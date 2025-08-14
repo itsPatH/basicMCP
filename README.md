@@ -2,6 +2,10 @@
 
 Este proyecto es un ejemplo básico de un servidor **MCP (Model Context Protocol)** implementado en Node.js. Define una herramienta simple para consultar información del clima de una ciudad utilizando la API pública de [Open-Meteo](https://open-meteo.com/).
 
+<a href="https://glama.ai/mcp/servers/@itsPatH/basicMCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@itsPatH/basicMCP/badge" alt="Basic Weather Tool MCP server" />
+</a>
+
 ## 📦 Características
 
 - Servidor MCP compatible utilizando `@modelcontextprotocol/sdk`.
